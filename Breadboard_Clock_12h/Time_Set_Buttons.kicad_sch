@@ -1641,16 +1641,16 @@
 		(uuid "0d966c18-0050-4c0d-a5e1-a1a7ca99686c")
 	)
 	(junction
-		(at 231.14 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "30286c28-f5a0-4715-b5f4-10ecf523fd53")
-	)
-	(junction
 		(at 226.06 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "43fc8f2b-bd4d-4fdd-9671-196954c05a4f")
+	)
+	(junction
+		(at 223.52 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "460daedc-6809-457d-b5c5-8756ec9de1d4")
 	)
 	(junction
 		(at 138.43 62.23)
@@ -2479,7 +2479,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 231.14 97.79 0)
+		(at 223.52 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2490,7 +2490,7 @@
 		(fields_autoplaced yes)
 		(uuid "2999db6b-3891-426d-b0f1-429725d252fd")
 		(property "Reference" "#PWR0136"
-			(at 231.14 104.14 0)
+			(at 223.52 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2501,7 +2501,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 231.14 102.87 0)
+			(at 223.52 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2511,7 +2511,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 231.14 97.79 0)
+			(at 223.52 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2522,7 +2522,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 97.79 0)
+			(at 223.52 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2533,7 +2533,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 231.14 97.79 0)
+			(at 223.52 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4082,7 +4082,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 231.14 93.98 0)
+		(at 223.52 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4093,7 +4093,7 @@
 		(fields_autoplaced yes)
 		(uuid "b2a5e4ec-15ab-476b-b466-9623d80cf770")
 		(property "Reference" "C11"
-			(at 234.95 92.7099 0)
+			(at 227.33 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4104,7 +4104,7 @@
 			)
 		)
 		(property "Value" "0.1uF 50V"
-			(at 234.95 95.2499 0)
+			(at 227.33 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4115,7 +4115,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm"
-			(at 232.1052 97.79 0)
+			(at 224.4852 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4126,7 +4126,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 93.98 0)
+			(at 223.52 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4137,7 +4137,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 231.14 93.98 0)
+			(at 223.52 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1300,17 +1300,6 @@
 		)
 		(uuid "339ff3bb-12c9-4dca-ab64-d394de76f90e")
 	)
-	(text "Supposed to be 1koh?? \nor was this the time constant \nresistor/cap pair"
-		(exclude_from_sim no)
-		(at 181.864 57.15 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(color 255 0 0 1)
-			)
-		)
-		(uuid "4f9e2269-4d0d-4360-a444-411ae20404ce")
-	)
 	(junction
 		(at 149.86 83.82)
 		(diameter 0)
@@ -1423,13 +1412,13 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 100.33) (xy 119.38 88.9)
+			(xy 119.38 100.33) (xy 152.4 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2985c17b-559e-4b00-a78c-1fa097658830")
+		(uuid "2cc938ee-e6da-425e-aa7b-e006f14f4e1b")
 	)
 	(wire
 		(pts
@@ -1503,13 +1492,13 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 100.33) (xy 152.4 100.33)
+			(xy 152.4 102.87) (xy 137.16 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6a37c19b-1ead-4386-af9a-4d614fbda6b4")
+		(uuid "695fd707-4a73-41b8-a0c2-c5a90538382c")
 	)
 	(wire
 		(pts
@@ -1583,6 +1572,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 88.9) (xy 119.38 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d04ef28-7811-4532-9e38-638bbd30299a")
+	)
+	(wire
+		(pts
 			(xy 180.34 125.73) (xy 158.75 125.73)
 		)
 		(stroke
@@ -1610,16 +1609,6 @@
 			(type default)
 		)
 		(uuid "cfd3bb9b-353a-4432-87e0-74a18834bbed")
-	)
-	(wire
-		(pts
-			(xy 152.4 102.87) (xy 137.16 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d656793d-98c5-4390-99a5-07c5f4d2d817")
 	)
 	(wire
 		(pts
