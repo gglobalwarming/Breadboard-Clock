@@ -1144,7 +1144,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 85.09) (xy 153.67 107.95)
+			(xy 153.67 92.71) (xy 153.67 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1244,13 +1244,13 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 85.09) (xy 153.67 85.09)
+			(xy 143.51 92.71) (xy 153.67 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dafe94f6-a93b-491e-9258-aa28e395b263")
+		(uuid "d3329359-c70d-45c5-ac7f-dd3d42b9649f")
 	)
 	(wire
 		(pts
@@ -1404,7 +1404,7 @@
 	)
 	(global_label "Square Wave 6Hz 50% Duty Cycle"
 		(shape input)
-		(at 153.67 85.09 0)
+		(at 153.67 92.71 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1414,7 +1414,7 @@
 		)
 		(uuid "e6cf02ce-f3ad-411a-99db-85049bd940a4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.3119 85.09 0)
+			(at 189.3119 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
