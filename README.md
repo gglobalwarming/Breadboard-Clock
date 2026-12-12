@@ -3,7 +3,9 @@ Files generated while building Ben Eater's breadboard clock following his YouTub
 
 Write-up reviewing how a few key elements of the clock work: In progress  
 Schematics: Complete
+**Note**: ICs are labeled (badly) in my picture of my completed clock, so that can also be used as a reference.
 Build clock: Complete
+**Note:** Replaced 220Ohm resistors for colons with 22kOhm resistors because I found them too bright. This is not reflected in the schematics. I also replaced the barrel jack with a breadboard compatible one.
 Test Clock: Complete
 Footprints: Need to check capacitor footprints, find/make proper button footprints  
 Board design: Not started.  
